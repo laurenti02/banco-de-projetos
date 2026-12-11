@@ -1,5 +1,9 @@
 # Banco de Projetos
 
+> App com login individual em que cada pessoa organiza os próprios projetos.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
 App web com login individual: cada pessoa cria sua conta e só enxerga os próprios projetos.
 Construído com **Next.js** (front-end) + **Supabase** (login e banco de dados) + **Vercel** (hospedagem).
 
@@ -117,3 +121,11 @@ lib/
 supabase/
   schema.sql                → comando que cria a tabela e as regras de acesso
 ```
+
+---
+
+## Autoria
+
+Desenvolvido por **Daiane Caroline Laurenti**, estudante de Análise e Desenvolvimento de Sistemas.
+
+[GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
